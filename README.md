@@ -65,5 +65,5 @@ Or open `Project2_Fraud_Detection_Pipeline.ipynb` in Jupyter and run all cells.
 
 ## Author
 
-**Adedokun Ibraheem Kolawole** — Brand Identity Designer & 3MTT Data Science Fellow
+**Adedokun Ibraheem Kolawole** — Brand Designer | Data Science | Python
 [Portfolio](https://doksstudio.netlify.app) · [Profile](https://hello.cv/ibraheem-adedokun)
