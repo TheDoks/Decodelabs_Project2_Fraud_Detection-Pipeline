@@ -47,7 +47,6 @@ Both models catch roughly 90% of fraud cases (recall), but Random Forest is far 
 | File | Description |
 |---|---|
 | `Project2_Fraud_Detection_Pipeline.ipynb` | Full pipeline, cell-by-cell with explanations, pre-executed |
-| `project2_fraud_detection_pipeline.py` | Same pipeline as a standalone script |
 | `creditcard.csv` | Raw input dataset (not included — see note below) |
 
 > **Note:** `creditcard.csv` is not included in this repo due to file size / licensing. Download it from the [Kaggle Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) and place it in the project root before running.
